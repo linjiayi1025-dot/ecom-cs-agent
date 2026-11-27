@@ -1,0 +1,10 @@
+,account,complaint,logistics,out_of_scope,payment,product_info,promo,return_refund,size_advice
+account,68,0,0,0,0,0,0,0,0
+complaint,0,68,0,0,0,0,0,0,0
+logistics,0,0,68,0,0,0,0,0,0
+out_of_scope,0,0,0,27,0,0,0,0,0
+payment,0,0,0,0,68,0,0,0,0
+product_info,0,0,0,0,0,68,0,0,0
+promo,0,0,0,0,0,0,68,0,0
+return_refund,0,0,0,0,0,0,0,68,0
+size_advice,0,0,0,0,0,0,0,0,68

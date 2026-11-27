@@ -1,0 +1,81 @@
+text,intent,template_id,pred,confidence
+预售的定金能退吗。。。,promo,promo_14,return_refund,0.5314653415950424
+预售的定金能退吗!!,promo,promo_14,return_refund,0.5314653415950424
+预售的定金能退吗,promo,promo_14,return_refund,0.5314653415950424
+预售的定金能退吗😂,promo,promo_14,return_refund,0.5314653415950424
+请问预售的定金能退吗。。。,promo,promo_14,return_refund,0.46251603360074045
+请问预售的定金能退吗😂,promo,promo_14,return_refund,0.46251603360074045
+请问预售的定金能退吗,promo,promo_14,return_refund,0.46251603360074045
+在吗预售的定金能退吗!!,promo,promo_14,return_refund,0.4579389533987902
+在吗预售的定金能退吗,promo,promo_14,return_refund,0.4579389533987902
+你好，实名认证怎么弄,account,account_13,out_of_scope,0.4421004046155751
+你好，实名认证怎么弄😂,account,account_13,out_of_scope,0.4421004046155751
+你好，实名认证怎么弄。。。,account,account_13,out_of_scope,0.4421004046155751
+在吗实名认证怎么弄,account,account_13,out_of_scope,0.4358949803286853
+我想问下预售的定金能退吗,promo,promo_14,return_refund,0.4234336882227947
+你好，预售的定金能退吗😂,promo,promo_14,return_refund,0.4144010286208661
+你好，预售的定金能退吗,promo,promo_14,return_refund,0.4144010286208661
+请问实名认证怎么弄!!,account,account_13,out_of_scope,0.3995105725234774
+预售的定金能退吗急！,promo,promo_14,return_refund,0.39757604821218956
+麻烦问一下预售的定金能退吗,promo,promo_14,return_refund,0.3961916739752417
+实名认证怎么弄,account,account_13,out_of_scope,0.3934467094259394
+实名认证怎么弄。。。,account,account_13,out_of_scope,0.3934467094259394
+实名认证怎么弄!!,account,account_13,out_of_scope,0.3934467094259394
+实名认证怎么弄😂,account,account_13,out_of_scope,0.3934467094259394
+客服在吗 预售的定金能退吗!!,promo,promo_14,return_refund,0.3798513985968811
+客服在吗 预售的定金能退吗😂,promo,promo_14,return_refund,0.3798513985968811
+客服在吗 预售的定金能退吗,promo,promo_14,return_refund,0.3798513985968811
+在吗实名认证杂么弄,account,account_13,out_of_scope,0.37651844832588743
+请问预售的定金能退吗急！,promo,promo_14,return_refund,0.362878529708321
+在吗预售的定金能退吗急！,promo,promo_14,return_refund,0.35924430700741833
+客服在吗 实名认证怎么弄。。。,account,account_13,out_of_scope,0.35868327634972136
+客服在吗 实名认证怎么弄,account,account_13,out_of_scope,0.35868327634972136
+预售的定金能退吗谢谢,promo,promo_14,return_refund,0.3564449447824265
+预售的定金能退吗麻烦尽快,promo,promo_14,return_refund,0.3554236241843168
+预售的定金能退吗在线等,promo,promo_14,return_refund,0.3532831605607145
+我想问下实名认证怎么弄😂,account,account_13,out_of_scope,0.34990947843923353
+我想问下实名认证怎么弄,account,account_13,out_of_scope,0.34990947843923353
+麻烦问一下实名认证怎么弄😂,account,account_13,out_of_scope,0.33918308274303816
+支付密码忘了怎么办😂,payment,payment_12,account,0.33700980706607264
+支付密码忘了怎么办,payment,payment_12,account,0.33700980706607264
+支付密码忘了怎么办!!,payment,payment_12,account,0.33700980706607264
+你好，预售的定金能退吗急！,promo,promo_14,return_refund,0.33572133325446313
+请问预售的定金能退吗在线等,promo,promo_14,return_refund,0.3302251398557339
+在吗预售的定金能退吗麻烦尽快,promo,promo_14,return_refund,0.3296717587420279
+麻烦问一下预售的定金能退吗急！,promo,promo_14,return_refund,0.3295086578441246
+请问预售的定金能退吗谢谢,promo,promo_14,return_refund,0.3292819405398618
+满减券的使用门槛是多少,promo,promo_13,size_advice,0.3219248035679143
+支付密码忘了怎么办急！,payment,payment_12,account,0.3192321470624643
+我想问下预售的定金能退吗谢谢,promo,promo_14,return_refund,0.31661266371841634
+你好，预售的定金能退吗麻烦尽快,promo,promo_14,return_refund,0.31314068490673747
+活动什么时候结束😂,promo,promo_12,logistics,0.3115624928197844
+活动什么时候结束,promo,promo_12,logistics,0.3115624928197844
+活动什么时候结束!!,promo,promo_12,logistics,0.3115624928197844
+活动什么时候结束。。。,promo,promo_12,logistics,0.3115624928197844
+麻烦问一下预售的定金能退吗麻烦尽快,promo,promo_14,return_refund,0.3069062862485459
+支付密码忘了怎么办在线等,payment,payment_12,account,0.30587951827537746
+满减券的使用门槛是多少急！,promo,promo_13,size_advice,0.3036475913400526
+你好，支付密码忘了怎么办!!,payment,payment_12,account,0.3027517579441399
+你好，支付密码忘了怎么办,payment,payment_12,account,0.3027517579441399
+活动什么时候结束急！,promo,promo_12,logistics,0.3022547852053389
+支付密码忘了怎么办麻烦尽快,payment,payment_12,account,0.3019267909480191
+支付密码忘了怎么办谢谢,payment,payment_12,account,0.2993048704741019
+客服在吗 支付密码忘了怎么办,payment,payment_12,account,0.2981086588332113
+客服在吗 支付密码忘了怎么办。。。,payment,payment_12,account,0.2981086588332113
+你好，满减券的使用门槛是多少,promo,promo_13,size_advice,0.2900844727128978
+重复支付了怎么退!!,payment,payment_14,account,0.2861297320551407
+重复支付了怎么退。。。,payment,payment_14,account,0.2861297320551407
+重复支付了怎么退,payment,payment_14,account,0.2861297320551407
+你好，支付密码忘了怎么办在线等,payment,payment_12,account,0.28608361856750064
+在吗支付密码忘了怎么办!!,payment,payment_12,account,0.2858634186221544
+在吗支付密码忘了怎么办。。。,payment,payment_12,account,0.2858634186221544
+在吗支付密码忘了怎么办急！,payment,payment_12,account,0.28441940228149704
+在吗实名认证怎么弄急！,account,account_13,out_of_scope,0.2840378505017354
+在吗活动什么时候结束,promo,promo_12,logistics,0.2834777087316131
+在吗活动什么时候结束!!,promo,promo_12,logistics,0.2834777087316131
+在吗活动什么时候结束。。。,promo,promo_12,logistics,0.2834777087316131
+你好，支付密码忘了怎么办麻烦尽快,payment,payment_12,account,0.28321452658348173
+请问支付密码忘了怎么办,payment,payment_12,account,0.28133867652515976
+重复支付了怎么退急！,payment,payment_14,account,0.28094752678358526
+请问活动什么时候结束,promo,promo_12,logistics,0.2790020764849517
+你好，新人券的使用门槛是多少。。。,promo,promo_13,size_advice,0.27729524843727715

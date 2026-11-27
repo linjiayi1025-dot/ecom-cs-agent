@@ -1,0 +1,11 @@
+{
+  "n": 571,
+  "intent_accuracy": 1.0,
+  "auto_answer_rate": 0.937,
+  "retrieval_hit_at_1": 1.0,
+  "escalation_rate": 0.063,
+  "escalation_precision": 0.9722,
+  "wrongly_escalated": 9,
+  "avg_latency_ms": 1.613,
+  "p95_latency_ms": 2.381
+}
